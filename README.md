@@ -88,5 +88,3 @@ npm run dev
 
 Buka [http://localhost:3000](http://localhost:3000) di browser (seperti Chrome/Edge/Firefox) untuk melihat hasil run proyek. Semua perubahan pada kode akan diperbarui secara otomatis.
 
----
-*Dikembangkan sebagai bagian dari penyelesaian program Capstone Project - CC26-PS108 (Dicoding).*
